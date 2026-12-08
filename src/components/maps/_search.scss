@@ -8,7 +8,7 @@
   width: 100%;
   margin: 0 !important;
   float: left;
-  border: 2px solid $govuk-border-colour;
+  border: 2px solid govuk-functional-colour(border);
   border-radius: 4px;
   background: govuk-colour("white");
   background-color: rgba(255, 255, 255, 1); // sass-lint:disable-line no-color-literals
@@ -53,7 +53,7 @@
 
   &:hover {
     opacity: 1;
-    background-color: govuk-colour("light-grey");
+    background-color: govuk-colour("black", $variant: "tint-95");
     filter: alpha(opacity=100);
   }
 
@@ -65,7 +65,7 @@
     content: "\f00d";
     visibility: visible;
     border: 0;
-    color: govuk-colour("dark-grey");
+    color: govuk-colour("black", $variant: "tint-25");
     background: 0 0;
     font-family: "FontAwesome";
     font-size: 24px;
@@ -97,7 +97,7 @@
   display: block;
   margin: 0;
   padding: 7px;
-  border-bottom: 1px govuk-colour("light-grey") solid;
+  border-bottom: 1px govuk-colour("black", $variant: "tint-95") solid;
   border-radius: 0;
   color: govuk-colour("smbc-black");
   background: govuk-colour("white");
@@ -108,13 +108,13 @@
 
   &:hover {
     color: govuk-colour("white");
-    background-color: govuk-colour("dark-grey");
+    background-color: govuk-colour("black", $variant: "tint-25");
   }
 }
 
 .smbc-map-search__tooltip--select {
-  border-top: 3px solid $govuk-focus-colour;
-  border-bottom: 3px solid $govuk-focus-colour;
+  border-top: 3px solid govuk-functional-colour(focus);
+  border-bottom: 3px solid govuk-functional-colour(focus);
   color: govuk-colour("white");
-  background-color: govuk-colour("dark-grey");
+  background-color: govuk-colour("black", $variant: "tint-25");
 }

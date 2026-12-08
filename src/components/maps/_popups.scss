@@ -7,7 +7,7 @@
 
 .smbc-map__item__header__block {
   display: flex;
-  color:  govuk-colour("light-grey");
+  color:  govuk-colour("black", $variant: "tint-95");
   align-items: center;
   @include govuk-font($size: 19);
 
@@ -45,7 +45,7 @@
     word-break: break-word;
 
     &:not(:last-of-type) {
-      border-bottom: 2px solid govuk-colour("light-grey");
+      border-bottom: 2px solid govuk-colour("black", $variant: "tint-95");
     }
 
     .item {
@@ -55,7 +55,7 @@
         display: inline-block;
         margin-top: 0;
         margin-bottom: 0;
-        color: govuk-colour("light-grey");
+        color: govuk-colour("black", $variant: "tint-95");
         font-size: 16px;
         font-weight: 400;
       }
@@ -88,8 +88,8 @@
     }
 
     .message-fault {
-      color: govuk-colour("white");
-      background-color: $govuk-error-colour;
+      color: govuk-functional-colour(inverse-text);
+      background-color: govuk-functional-colour(error);
     }
 
     .message-maintenance {
@@ -98,7 +98,7 @@
     }
 
     .last-updated {
-      color: govuk-colour("light-grey");
+      color: govuk-colour("black", $variant: "tint-95");
       font-size: 16px;
       text-align: center;
     }

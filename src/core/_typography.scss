@@ -23,7 +23,7 @@
     &:after {
       content: "";
       margin: 0 10px 0 0;
-      border-top: 1px solid $govuk-border-colour;
+      border-top: 1px solid govuk-functional-colour(border);
       flex: 1 0 30px;
 
       @include govuk-media-query($from: desktop) {

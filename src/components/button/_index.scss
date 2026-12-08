@@ -1,3 +1,5 @@
+@use "sass:string";
+
 @import "../../settings/all";
 @import "../../helpers/all";
 
@@ -5,16 +7,16 @@
   margin-bottom: 0;
   padding: 0;
   border: none; // sass-lint:disable-line border-zero
-  color: $govuk-link-colour;
+  color: govuk-functional-colour(link);
   background: none;
   box-shadow: none;
   text-decoration: underline;
   cursor: pointer;
-  text-decoration-thickness: unquote("max(1px, .0625rem)"); // sass-lint:disable-line no-misspelled-properties
+  text-decoration-thickness: string.unquote("max(1px, .0625rem)"); // sass-lint:disable-line no-misspelled-properties
   text-underline-offset: .1em; // sass-lint:disable-line no-misspelled-properties
 
   &:hover {
-    color: $govuk-link-hover-colour;
+    color: govuk-functional-colour(link-hover);
     background-color: transparent;
     text-decoration: underline;
     text-decoration-thickness: 3px; // sass-lint:disable-line no-misspelled-properties
