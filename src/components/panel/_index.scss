@@ -22,7 +22,7 @@
 
   @include govuk-media-query($media-type: print) {
     border-color: currentColor;
-    color: $govuk-print-text-colour;
+    color: govuk-functional-colour(print-text);
     background: none;
   }
 }

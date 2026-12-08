@@ -3,6 +3,6 @@
 
 .smbc-vertical-section-break {
   @include govuk-media-query($from: tablet) {
-    border-right: 1px solid $govuk-border-colour;
+    border-right: 1px solid govuk-functional-colour(border);
   }
 }

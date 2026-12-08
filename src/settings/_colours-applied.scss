@@ -4,8 +4,10 @@
 
 @import "../helpers/colour";
 
-$govuk-brand-colour: govuk-colour("smbc-green");
-$govuk-link-colour: govuk-colour("smbc-green");
-$govuk-link-hover-colour: govuk-colour("smbc-black");
+$govuk-functional-colours: (
+  brand: govuk-colour("smbc-green"),
+  link: govuk-colour("smbc-green"),
+  link-hover: govuk-colour("smbc-black")
+) !default;
 
 $smbc-calendar-weekdays-colour: govuk-colour("smbc-pale-teal");

@@ -2,4 +2,8 @@
   @extend .govuk-footer; // sass-lint:disable-line placeholder-in-extend
 
   border-top-width: 4px;
+
+  .govuk-footer__section-break {
+    border-bottom-color: govuk-functional-colour(brand);
+  }
 }

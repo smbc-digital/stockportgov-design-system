@@ -16,6 +16,12 @@ const eol = require('gulp-eol')
 const concat = require('gulp-concat')
 const gzip = require('gulp-gzip')
 
+const sassOptions = {
+  includePaths: ['node_modules'],
+  quietDeps: true,
+  silenceDeprecations: ['import', 'legacy-js-api']
+}
+
 const errorHandler = function (error) {
   console.error(error.message)
 
@@ -32,7 +38,7 @@ gulp.task('scss:compile', () => {
   return gulp
     .src(compileStylesheet)
     .pipe(plumber(errorHandler))
-    .pipe(sass())
+    .pipe(sass(sassOptions))
     .pipe(postcss([autoprefixer, cssnano]))
     .pipe(gzip({ append: false }))
     .pipe(
@@ -53,7 +59,7 @@ gulp.task('scss:compilelocal', () => {
   return gulp
     .src(compileStylesheet)
     .pipe(plumber(errorHandler))
-    .pipe(sass())
+    .pipe(sass(sassOptions))
     .pipe(postcss([autoprefixer, cssnano]))
     .pipe(
       rename({
