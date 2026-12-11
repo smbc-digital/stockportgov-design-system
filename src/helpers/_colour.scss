@@ -2,7 +2,17 @@
 /// @group helpers/colour
 ////
 
+@use "sass:map";
+@use "sass:meta";
+@use "sass:string";
+
 @import "../settings/colours-palette";
+
+$_smbc-govuk-colour-function: null !default;
+
+@if $_smbc-govuk-colour-function == null and meta.function-exists("govuk-functional-colour") {
+  $_smbc-govuk-colour-function: meta.get-function("govuk-colour") !global;
+}
 
 /// Get colour
 ///
@@ -13,16 +23,12 @@
 /// @throw if `$colour` is not a colour from the colour palette
 /// @access public
 
-@function govuk-colour($colour) {
-  $colour: quote($colour);
+@function govuk-colour($colour, $variant: primary) {
+  $colour: string.quote($colour);
 
-  @if map-has-key($smbc-colours, $colour) {
-    @return map-get($smbc-colours, $colour);
+  @if map.has-key($smbc-colours, $colour) {
+    @return map.get($smbc-colours, $colour);
   }
 
-  @if not map-has-key($govuk-colours, $colour) {
-    @error "Unknown colour `#{$colour}`";
-  }
-
-  @return map-get($govuk-colours, $colour);
+  @return meta.call($_smbc-govuk-colour-function, $colour, $variant: $variant);
 }

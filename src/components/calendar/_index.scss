@@ -37,21 +37,21 @@
 
   &:hover {
     color: govuk-colour("black");
-    background-color: govuk-colour("light-grey");
+    background-color: govuk-colour("black", $variant: "tint-95");
     cursor: pointer;
   }
 
   &:focus {
-    border-color: $govuk-focus-colour;
+    border-color: govuk-functional-colour(focus);
     outline: $govuk-focus-width solid transparent;
-    box-shadow: inset 0 0 0 1px $govuk-focus-colour;
+    box-shadow: inset 0 0 0 1px govuk-functional-colour(focus);
   }
 
   &:focus:not(:active):not(:hover) {
-    border-color: $govuk-focus-colour;
-    color: $govuk-focus-text-colour;
-    background-color: $govuk-focus-colour;
-    box-shadow: inset 0 -2px 0 govuk-colour("black"), 0 2px 0 $govuk-focus-text-colour;
+    border-color: govuk-functional-colour(focus);
+    color: govuk-functional-colour(focus-text);
+    background-color: govuk-functional-colour(focus);
+    box-shadow: inset 0 -2px 0 govuk-colour("black"), 0 2px 0 govuk-functional-colour(focus-text);
   }
 
   &:active {
@@ -104,7 +104,7 @@
 }
 
 .smbc-calendar__cell--disabled {
-  background-color: govuk-colour("light-grey");
+  background-color: govuk-colour("black", $variant: "tint-95");
 
   &:hover {
     cursor: default;
@@ -139,16 +139,16 @@
   }
 
   &:focus + label {
-    border-color: $govuk-focus-colour;
+    border-color: govuk-functional-colour(focus);
     outline: $govuk-focus-width solid transparent;
-    box-shadow: inset 0 0 0 1px $govuk-focus-colour;
+    box-shadow: inset 0 0 0 1px govuk-functional-colour(focus);
   }
 
   &:focus:not(:active):not(:hover) + label {
-    border-color: $govuk-focus-colour;
-    color: $govuk-focus-text-colour;
-    background-color: $govuk-focus-colour;
-    box-shadow: inset 0 -2px 0 govuk-colour("black"), 0 2px 0 $govuk-focus-text-colour;
+    border-color: govuk-functional-colour(focus);
+    color: govuk-functional-colour(focus-text);
+    background-color: govuk-functional-colour(focus);
+    box-shadow: inset 0 -2px 0 govuk-colour("black"), 0 2px 0 govuk-functional-colour(focus-text);
   }
 
   &:checked + label {
@@ -177,10 +177,10 @@
 }
 
 .smbc-calendar__label--disabled {
-  color: govuk-colour("dark-grey");
+  color: govuk-colour("black", $variant: "tint-25");
 
   &:hover {
-    background-color: govuk-colour("light-grey");
+    background-color: govuk-colour("black", $variant: "tint-95");
     cursor: default;
   }
 }

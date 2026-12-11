@@ -97,7 +97,7 @@
       > .search-tip {
         margin: 0;
         padding: 7px;
-        border-bottom: 1px govuk-colour("light-grey") solid;
+        border-bottom: 1px govuk-colour("black", $variant: "tint-95") solid;
         border-radius: 0;
         background: govuk-colour("white");
         font-size: .75em;
@@ -105,15 +105,15 @@
 
         &:hover {
           color: govuk-colour("white");
-          background-color: govuk-colour("dark-grey");
+          background-color: govuk-colour("black", $variant: "tint-25");
         }
       }
 
       > .search-tip-select { // sass-lint:disable-line no-qualifying-elements
-        border-top: 3px solid $govuk-focus-colour;
-        border-bottom: 3px solid $govuk-focus-colour;
+        border-top: 3px solid govuk-functional-colour(focus);
+        border-bottom: 3px solid govuk-functional-colour(focus);
         color: govuk-colour("white");
-        background-color: govuk-colour("dark-grey");
+        background-color: govuk-colour("black", $variant: "tint-25");
       }
     }
 
@@ -136,7 +136,7 @@
         content: "\f002";
         padding: 0 12px 0 6px;
         border: 0;
-        color: govuk-colour("dark-grey");
+        color: govuk-colour("black", $variant: "tint-25");
         background: 0 0;
         font-family: "FontAwesome";
         font-size: 20px;
@@ -151,14 +151,14 @@
       line-height: 26px;
 
       &:hover {
-        background-color: govuk-colour("light-grey");
+        background-color: govuk-colour("black", $variant: "tint-95");
       }
 
       &::after {
         content: "\f00d";
         visibility: visible;
         border: 0;
-        color: govuk-colour("dark-grey");
+        color: govuk-colour("black", $variant: "tint-25");
         background: 0 0;
         font-family: "FontAwesome";
         font-size: 20px;

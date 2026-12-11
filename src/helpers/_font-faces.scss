@@ -19,8 +19,8 @@
     @at-root {
       @font-face {
         font-family: "Public Sans";
-        src: govuk-font-url("PublicSans-ExtraBold.woff2") format("woff2"),
-              govuk-font-url("PublicSans-ExtraBold.woff") format("woff");
+        src: url("#{$govuk-fonts-path}PublicSans-ExtraBold.woff2") format("woff2"),
+             url("#{$govuk-fonts-path}PublicSans-ExtraBold.woff") format("woff");
         font-weight: 800;
         font-style: normal;
         font-display: fallback;
@@ -28,8 +28,8 @@
 
       @font-face {
         font-family: "Public Sans";
-        src: govuk-font-url("PublicSans-Regular.woff2") format("woff2"),
-              govuk-font-url("PublicSans-Regular.woff") format("woff");
+        src: url("#{$govuk-fonts-path}PublicSans-Regular.woff2") format("woff2"),
+             url("#{$govuk-fonts-path}PublicSans-Regular.woff") format("woff");
         font-weight: normal;
         font-style: normal;
         font-display: fallback;

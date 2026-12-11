@@ -61,7 +61,7 @@
     &__separator {
       height: 0;
       margin: 5px -10px 5px -6px;
-      border-top: 1px solid govuk-colour("light-grey");
+      border-top: 1px solid govuk-colour("black", $variant: "tint-95");
     }
 
     &__svg {
@@ -111,8 +111,8 @@
     height: 30px;
     padding: 2px;
     border-radius: 5px;
-    color: govuk-colour("white");
-    background-color: $govuk-border-colour;
+    color: govuk-functional-colour(inverse-text);
+    background-color: govuk-functional-colour(border);
     font-weight: $govuk-font-weight-bold;
     text-align: center;
     text-decoration: none;
@@ -125,7 +125,7 @@
     }
 
     &:hover {
-      background-color: govuk-colour("dark-grey");
+      background-color: govuk-colour("black", $variant: "tint-25");
     }
   }
 }
