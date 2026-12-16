@@ -33,8 +33,15 @@
   background-color: govuk-colour("red");
 }
 
+.smbc-panel__lead {
+  @extend .govuk-body-lead;
+
+  color: govuk-colour("smbc-black");
+}
+
 .smbc-panel__body {
   @extend .govuk-body;
 
   margin-bottom: 0;
+  color: govuk-colour("smbc-black");
 }
